@@ -3,7 +3,7 @@ Welcome to the tudac wiki!
 
 # tudac
 
-## MEMBER
+###  MEMBER
 
 ***
-## 진행상황
+###  진행상황
