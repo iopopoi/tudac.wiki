@@ -13,4 +13,4 @@
 (_team_) Team repository개설 + slack 기록하기 + 서로의 github주소 공유하기 + tudac 아이콘 정하기 
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/tudac_path.png " alt="drawing" width="300"/></p>
 ###### 2020.05.17
-(_team_) 주말 프로젝트 주제 정하기( [LOL api](https://developer.riotgames.com)를 이용한 정보를 제공하는 웹 개발 || [Youtube api](https://developers.google.com/youtube/v3/getting-started?hl=ko)를 이용한 웹개발)
+(_team_) 주말 프로젝트 주제 정하기(**LOL api**를 이용한 정보를 제공하는 웹 개발 || **Youtube api**를 이용한 웹개발)
