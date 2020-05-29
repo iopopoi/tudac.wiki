@@ -12,5 +12,6 @@
 
 (_team_) Team repository개설 + slack 기록하기 + 서로의 github주소 공유하기 + tudac 아이콘 정하기 
 
+
 ###### 2020.05.17
 (_team_) 팀 음성채팅방 개설 + 팀명(tudac)정하기
