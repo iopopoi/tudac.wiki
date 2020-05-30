@@ -34,4 +34,5 @@ Team repository개설 + slack 기록하기 + 서로의 github주소 공유하기
 > (_team_) <br>
 기말 프로젝트 주제 변경(**지도 api**를 이용한 웹 개발) + 웹공간의 구성요소 정하고 회의하기
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/random_element.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/random_%EC%88%9C%EC%84%9C%EB%8F%84.jpg" alt="drawing" height="100"/></p>
+
 > (_iopopoi_)
