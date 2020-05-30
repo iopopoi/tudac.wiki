@@ -27,3 +27,4 @@ Team repository개설 + slack 기록하기 + 서로의 github주소 공유하기
 
 > (_team_) <br>
 웹 공간을 채울 정보들 정하기( 약간의 디자인과 구성요소 정하고 회의 하기)
+<img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/lol_element.png" alt="drawing" width="200"/>
