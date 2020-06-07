@@ -49,3 +49,5 @@ tudac의 wiki 및 Readme.md 형식 수정
 about.html, events.html(언제가?)의 디자인 수정 및 페이지의 기본 디자인 지정<br><br>
 >(_iopopoi_)<br>
 index.html(tudac_main), contact.html(심심해?),  sermons.html(어디가?)의 디자인 수정 및 menu바 디자인 수정<br>
+> (_team_) <br>
+페이지 메인화면 디자인 수정 및 커밋 메시지 형식 수정, api key를 위한 .gitignore 활용
