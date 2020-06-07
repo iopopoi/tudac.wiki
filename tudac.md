@@ -36,3 +36,12 @@ Team repository개설 + slack 기록하기 + 서로의 github주소 공유하기
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/random_element.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/random_%EC%88%9C%EC%84%9C%EB%8F%84.jpg" alt="drawing" height="100"/></p>
 
 > (_iopopoi_)
+tudac의 wiki및 Readme.md 형식 수정
+
+###### 2020.06.07~2020.06.08
+> (_Lee-SungMin_&_iopopoi_)
+오픈 소스를 활용하여 front의 기본 디자인을 구성함
+> (_Lee-SungMin_)
+about.html의 디자인 수정 및 페이지의 기본 디자인 지정
+>(_iopopoi_)
+index.html의 디자인 수정 및 menu바 디자인 수정
