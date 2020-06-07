@@ -48,4 +48,4 @@ tudac의 wiki 및 Readme.md 형식 수정
 > (_Lee-SungMin_)<br>
 about.html,events.html(언제가?)의 디자인 수정 및 페이지의 기본 디자인 지정<br>
 >(_iopopoi_)<br>
-index.html(tudac_main),contact.html(심심해?), sermons.html(어디가?)의 디자인 수정 및 menu바 디자인 수정<br>
+index.html(tudac_main),contact.html(심심해?),  sermons.html(어디가?)의 디자인 수정 및 menu바 디자인 수정<br>
