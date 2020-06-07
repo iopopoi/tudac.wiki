@@ -42,6 +42,7 @@ tudac의 wiki 및 Readme.md 형식 수정
 > (_Lee-SungMin_, _iopopoi_)<br>
 오픈 소스를 활용하여 front의 기본 디자인을 구성함<br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_base(1).png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_base(2).png" alt="drawing" height="100"/></p>
+
 > (_Lee-SungMin_)<br>
 about.html의 디자인 수정 및 페이지의 기본 디자인 지정<br>
 >(_iopopoi_)<br>
