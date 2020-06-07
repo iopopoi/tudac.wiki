@@ -46,6 +46,6 @@ tudac의 wiki 및 Readme.md 형식 수정
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_base(1).png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_base(2).png" alt="drawing" height="100"/></p>
 
 > (_Lee-SungMin_)<br>
-about.html의 디자인 수정 및 페이지의 기본 디자인 지정<br>
+about.html,events.html(언제가?)의 디자인 수정 및 페이지의 기본 디자인 지정<br>
 >(_iopopoi_)<br>
-index.html의 디자인 수정 및 menu바 디자인 수정<br>
+index.html(tudac_main),contact.html(심심해?), sermons.html(어디가?)의 디자인 수정 및 menu바 디자인 수정<br>
