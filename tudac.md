@@ -39,7 +39,7 @@ Team repository개설 + slack 기록하기 + 서로의 github주소 공유하기
 tudac의 wiki 및 Readme.md 형식 수정
 
 ###### 2020.06.07~2020.06.08
-> (_Lee-SungMin_ & _iopopoi_)<br>
+> (_Lee-SungMin_, _iopopoi_)<br>
 오픈 소스를 활용하여 front의 기본 디자인을 구성함<br>
 > (_Lee-SungMin_)<br>
 about.html의 디자인 수정 및 페이지의 기본 디자인 지정<br>
