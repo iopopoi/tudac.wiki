@@ -45,3 +45,4 @@ tudac의 wiki 및 Readme.md 형식 수정
 about.html의 디자인 수정 및 페이지의 기본 디자인 지정<br>
 >(_iopopoi_)<br>
 index.html의 디자인 수정 및 menu바 디자인 수정<br>
+<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_base(1).png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_base(2).png" alt="drawing" height="100"/></p>
