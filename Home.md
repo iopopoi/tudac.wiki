@@ -61,5 +61,5 @@ web/tudac_web/ django앱 작성 시작 및 탬플릿에 index.html 연결
 > (_team_) <br>
 front 디자인 회의 - 개발자 소개를 위한 프로필 이미지 추가, 주제에 맟는 이미지 선정
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/menu_image.png" alt="drawing" height="150"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/dev_comment.png" alt="drawing" height="150"/></p>
->(_kjmin622_) <br>
+> (_kjmin622_) <br>
 index.html에 css, img, js 연동(static 추가)
