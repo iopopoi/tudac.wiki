@@ -52,7 +52,5 @@ index.html(tudac_main), contact.html(심심해?),  sermons.html(어디가?)의 �
 > (_team_) <br>
 페이지 메인화면 디자인 수정 및 커밋 메시지 형식 수정, api key를 위한 .gitignore 활용
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_base(3).png" alt="drawing" height="150"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_base(4).png" alt="drawing" height="150"/></p>
-
-###### ~2020.06.07
 > (_kjmin622_)<br>
 web/tudac_web/ django앱 작성 시작 및 탬플릿에 index.html 연결
