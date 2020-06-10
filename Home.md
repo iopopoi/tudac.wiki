@@ -68,7 +68,7 @@ index.html에 css, img, js 연동(static 추가)
 ###### 2020.06.09
 
 > (_team_) <br>
-front 디자인 footer의 내부 조정<br><br>
+home화면의 content내용설명 정리 및 footer의 내부 조정<br><br>
 > (_Lee-SungMin_)<br>
 footer기능 요소 수정<br><br>
 >(_iopopoi_) <br>
