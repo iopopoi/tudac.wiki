@@ -68,7 +68,7 @@ index.html에 css, img, js 연동(static 추가)
 ###### 2020.06.09
 
 > (_team_) <br>
-front 디자인 footer의 내부 조정
+front 디자인 footer의 내부 조정<br>
 >(_iopopoi_) <br>
 개발자 icon 디자인 및 제작
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/web/tudac_web/indexPage/static/images/bird_icon.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/web/tudac_web/indexPage/static/images/gom_icon.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/web/tudac_web/indexPage/static/images/rabbit_icon.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/web/tudac_web/indexPage/static/images/cat_icon.png" alt="drawing" height="100"/></p>
@@ -78,7 +78,7 @@ front 디자인 footer의 내부 조정
 
 ###### 2020.06.10
 > (_team_)<br>
-이후 작업을 위한 구성요소 회의 및 세부 페이지들에 대한 의견 조정
+이후 작업을 위한 구성요소 회의 및 세부 페이지들에 대한 의견 조정<br>
 > (_Lee-SungMin_, _iopopoi_)<br>
 footer의 디자인 변경 및 개발자 소개의 아이콘을 수정함<br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/footer2.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/prof.png" alt="drawing" height="100"/></p>
