@@ -56,7 +56,7 @@ index.html(tudac_main), contact.html(심심해?),  sermons.html(어디가?)의 �
 > (_kjmin622_)<br>
 web/tudac_web/ django앱 작성 시작 및 탬플릿에 index.html 연결
 
-###### 2020.06.08~2020.06.09
+###### 2020.06.08
 
 > (_team_) <br>
 front 디자인 회의 - 개발자 소개를 위한 프로필 이미지 추가, 주제에 맟는 이미지 선정
@@ -64,3 +64,21 @@ front 디자인 회의 - 개발자 소개를 위한 프로필 이미지 추가, 
 
 > (_kjmin622_)<br>
 index.html에 css, img, js 연동(static 추가)
+
+###### 2020.06.09
+
+> (_team_) <br>
+front 디자인 footer의 내부 조정
+
+>(_iopopoi_) <br>
+개발자 icon 디자인 및 제작
+<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/web/tudac_web/indexPage/static/images/bird_icon.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/web/tudac_web/indexPage/static/images/gom_icon.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/web/tudac_web/indexPage/static/images/rabbit_icon.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/web/tudac_web/indexPage/static/images/cat_icon.png" alt="drawing" height="100"/></p>
+
+
+
+
+###### 2020.06.10
+
+> (_Lee-SungMin_, _iopopoi_)<br>
+footer의 디자인 변경 및 개발자 소개의 아이콘을 수정함<br>
+<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/footer2.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/prof.png" alt="drawing" height="100"/></p>
