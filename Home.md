@@ -78,7 +78,8 @@ front 디자인 footer의 내부 조정
 
 
 ###### 2020.06.10
-
+> (_team_)<br>
+이후 작업을 위한 구성요소 회의 및 세부 페이지들에 대한 의견 조정
 > (_Lee-SungMin_, _iopopoi_)<br>
 footer의 디자인 변경 및 개발자 소개의 아이콘을 수정함<br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/footer2.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/prof.png" alt="drawing" height="100"/></p>
