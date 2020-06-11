@@ -77,6 +77,7 @@ footer기능 요소 수정<br><br>
 
 > (_kjmin622_) <br>
 index.html 포함 총 5개 html을 views.py - url.py에 추가(path 추가)
+index페이지 경로 단순화 (localhost:xxxx로 바로 접근 가능하도록)
 
 
 
