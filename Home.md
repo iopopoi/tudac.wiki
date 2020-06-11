@@ -76,7 +76,7 @@ footer기능 요소 수정<br><br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/web/tudac_web/indexPage/static/images/bird_icon.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/web/tudac_web/indexPage/static/images/gom_icon.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/web/tudac_web/indexPage/static/images/rabbit_icon.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/web/tudac_web/indexPage/static/images/cat_icon.png" alt="drawing" height="100"/></p>
 
 > (_kjmin622_) <br>
-index.html 포함 총 5개 html을 views.py - url.py에 추가(path 추가)
+index.html 포함 총 5개 html을 views.py - url.py에 추가(path 추가)<br>
 index페이지 경로 단순화 (localhost:xxxx로 바로 접근 가능하도록)
 
 
