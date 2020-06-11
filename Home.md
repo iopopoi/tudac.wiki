@@ -91,7 +91,7 @@ footer의 디자인 변경 및 개발자 소개의 아이콘을 수정함<br>
 
 ###### 2020.06.11
 > (_team_)<br>
-개인 역할 조정을 위한회의 및 역할 분담<br><br>
+개인 역할 조정을 위한 회의 및 역할 분담<br><br>
 > (_Lee-SungMin_, _iopopoi_)<br>
 front 페이지들의 메인 color구성 및 수정<br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_color2.png" alt="drawing" height="100"/></p>
