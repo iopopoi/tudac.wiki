@@ -99,4 +99,4 @@ front 페이지들의 메인 color구성 및 수정<br>
 > (_Huskycat1202_)<br>
 '어디가'에 들어갈 장소 DB(서울) 10곳 추가<br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/DB 1-10.png"
-alt="drawing" height="200"/></p>
+alt="drawing" height="300"/></p>
