@@ -95,3 +95,8 @@ footer의 디자인 변경 및 개발자 소개의 아이콘을 수정함<br>
 > (_Lee-SungMin_, _iopopoi_)<br>
 front 페이지들의 메인 color구성 및 수정<br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_color2.png" alt="drawing" height="100"/></p>
+
+> (_Huskycat1202_)<br>
+'어디가'에 들어갈 장소 DB(서울) 10곳 추가<br>
+<p align="center">img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/DB 1-10.png"
+alt="drawing' height="100"/></p>
