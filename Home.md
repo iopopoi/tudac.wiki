@@ -109,3 +109,18 @@ models.py에 지도 데이터베이스 클래스 생성 및 마이그레이션<b
 ###### 2020.06.21
 > (_kjmin622_)<br>
 Test.html에 여행/놀러 갈 날짜 정해주는 코드 작성, Test.html에 있는 모든 코드에 대해 다른 html에 이식할 수 있도록 주석 작성<br>
+
+###### 2020.06.22~2020.06.23
+> (_iopopoi_)<br>
+어디가?와 언제가? 페이지의 디자인 및 반응형 기능 구현, 백엔드에서 구현한 기능 추가 및 디자인 설정<br><br>
+> (_iopopoi_, _Lee-SungMin_)<br>
+tudac의 전체 페이지 디자인 회의 및 각 기능에 맞는 문구 작성, tudac체 추가작으로 필요한 기능 구상 및 계획 정리<br>
+<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_base(1).png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_base(2).png" alt="drawing" height="100"/></p>
+
+###### 2020.06.23~2020.06.24
+> (_team_)<br>
+전체 기능에 대한 회의및 디자인
+>>where_어디가?의 디자인에 맞는 기능추가를 위한 정보 전달<br>
+boring_심심해?의 디자인 회의및 기능 구현<br>
+> (_iopopoi_)<br>
+boring_심심해? 페이지의 디자인 및 반응형 구현, tudac의 main 페이지의 개발자 멘트 기입 <br>
