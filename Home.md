@@ -142,3 +142,6 @@ map_db에 theme column 추가<br>
 boring_db 생성, 데이터 추가<br>
 어디가 map에 연동될 theme icon 추가<br>
 map_db에 부산 5곳, 대구 5곳 추가<br>
+
+> (_Lee-SungMin_)<br>
+where_어디가?, when_언제가?, Boring_심심해?, About_궁금해?의 핵심 버튼 디자인 및 적용<br>
