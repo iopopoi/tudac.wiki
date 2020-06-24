@@ -136,7 +136,6 @@ contact.html 디자인 수정<br>
 extra.css boring 반응형 추가,수정<br>
 indexPage 버튼 수정, 전체비율 조정, where 기본이미지 변경<br>
 
-
 > (_kjmin622_)<br>
 boring_심심해? 이름 입력 -> 버튼 -> 백엔드 -> 데이터베이스 -> 백엔드에서 랜덤연산 -> 이름 및 할 일 POST 반환<br>
 사용자 편의성 위해 이름 입력창에서 엔터 누르면 칸 또는 생기게, 빈 입력창에서 백스페이스 누르면 칸 줄어드는 기능 추가<br>
@@ -148,7 +147,8 @@ where_어디가?에 데이터베이스의 이미지도 같이 웹에 출력되�
 map_db에 theme column 추가<br>
 boring_db 생성, 데이터 추가<br>
 어디가 map에 연동될 theme icon 추가<br>
-map_db에 부산 5곳, 대구 5곳 추가<br>
+map_db에 부산 5곳, 대구 5곳, 인천 5곳, 광주 5곳 추가<br>
+서문야시장 theme market.png -> shopping.png 변경, 오류 해결<br>
 
 > (_Lee-SungMin_)<br>
 where_어디가?, when_언제가?, Boring_심심해?, About_궁금해?의 핵심 버튼 디자인 및 적용<br>
