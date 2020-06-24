@@ -129,8 +129,13 @@ tudac의 전체 페이지 디자인 회의 및 각 기능에 맞는 문구 작�
 >>where_어디가?의 디자인에 맞는 기능추가를 위한 정보 전달<br>
 boring_심심해?의 디자인 회의및 기능 구현<br>
 
+
 > (_iopopoi_)<br>
 boring_심심해? 페이지의 디자인 및 반응형 구현, tudac의 main 페이지의 개발자 멘트 기입 <br>
+contact.html 디자인 수정<br>
+extra.css boring 반응형 추가,수정<br>
+indexPage 버튼 수정, 전체비율 조정, where 기본이미지 변경<br>
+
 
 > (_kjmin622_)<br>
 boring_심심해? 이름 입력 -> 버튼 -> 백엔드 -> 데이터베이스 -> 백엔드에서 랜덤연산 -> 이름 및 할 일 POST 반환<br>
