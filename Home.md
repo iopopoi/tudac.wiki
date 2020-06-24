@@ -79,7 +79,9 @@ footer기능 요소 수정<br><br>
 index.html 포함 총 5개 html을 views.py - url.py에 추가(path 추가)<br>
 index페이지 경로 단순화 (localhost:xxxx로 바로 접근 가능하도록)
 
-
+> (_huskycat1202_) <br>
+어디가, 언제가, 심심해 이미지 추가<br>
+개발자 멘트 이미지 추가
 
 ###### 2020.06.10
 > (_team_)<br>
@@ -96,7 +98,8 @@ footer의 디자인 변경 및 개발자 소개의 아이콘을 수정함<br>
 front 페이지들의 메인 color구성 및 수정<br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/main_color2.png" alt="drawing" height="100"/></p>
 
-> (_Huskycat1202_)<br>
+> (_huskycat1202_)<br>
+events.html 경로 수정<br>
 '어디가'에 들어갈 장소 DB(서울) 10곳 추가<br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/DB 1-10.png"
 alt="drawing" height="300"/></p>
@@ -105,6 +108,10 @@ alt="drawing" height="300"/></p>
 models.py에 지도 데이터베이스 클래스 생성 및 마이그레이션<br>
 '어디가'페이지 디자인이 끝나면 바로 이식 가능하도록 네이버 지도 api와 DB 연동한 테스트 웹 작성<br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/random_map_select.gif" alt="drawing" height="300"></img></p>
+
+###### 2020.06.12
+> (_huskycat1202_)<br>
+mab_db에 서울 10곳 좌표 추가<br>
 
 ###### 2020.06.21
 > (_kjmin622_)<br>
@@ -129,3 +136,9 @@ boring_심심해? 페이지의 디자인 및 반응형 구현, tudac의 main 페
 boring_심심해? 이름 입력 -> 버튼 -> 백엔드 -> 데이터베이스 -> 백엔드에서 랜덤연산 -> 이름 및 할 일 POST 반환<br>
 사용자 편의성 위해 이름 입력창에서 엔터 누르면 칸 또는 생기게, 빈 입력창에서 백스페이스 누르면 칸 줄어드는 기능 추가<br>
 where_어디가? 텍스트로 구성된 결과창에서 캘린더로 결과창이 띄워지도록 변경<br>
+
+> (_huskycat1202_)<br>
+map_db에 theme column 추가<br>
+boring_db 생성, 데이터 추가<br>
+어디가 map에 연동될 theme icon 추가<br>
+map_db에 부산 5곳, 대구 5곳 추가<br>
