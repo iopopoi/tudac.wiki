@@ -160,5 +160,5 @@ map_db에 부산 5곳, 대구 5곳, 인천 5곳, 광주 5곳 추가<br>
 where_어디가?, when_언제가?, Boring_심심해?, About_궁금해?의 핵심 버튼 디자인 및 적용<br>
 캘린더 색감 수정 (버튼 색과 조화)<br>
 푸터에 tudac 로고 아이콘 삽입<br>
-<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/where_btn.png" alt="drawing" height="150px"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/when_btn.png" alt="drawing" height="60"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/boring_btn.png" alt="drawing" height="60"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/about_btn.png" alt="drawing" height="60"/></p>
+<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/where_btn.png" alt="drawing" height="150px"/></p><p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/when_btn.png" alt="drawing" height="60"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/boring_btn.png" alt="drawing" height="60"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/about_btn.png" alt="drawing" height="60"/></p>
 
