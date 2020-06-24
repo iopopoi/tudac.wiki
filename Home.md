@@ -120,7 +120,7 @@ Test.html에 여행/놀러 갈 날짜 정해주는 코드 작성, Test.html에 �
 ###### 2020.06.22~2020.06.23
 > (_iopopoi_)<br>
 어디가?와 언제가? 페이지의 디자인 및 반응형 기능 구현, 백엔드에서 구현한 기능 추가 및 디자인 설정<br>
-<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_where1.png" alt="drawing" height="100" border="1px"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_where2.png" alt="drawing" height="100"/></p>
+<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_where1.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_where2.png" alt="drawing" height="100"/></p>
 
 > (_iopopoi_, _Lee-SungMin_)<br>
 tudac의 전체 페이지 디자인 회의 및 각 기능에 맞는 문구 작성, tudac에 추가작으로 필요한 기능 구상 및 계획 정리<br>
