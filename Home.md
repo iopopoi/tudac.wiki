@@ -162,3 +162,7 @@ where_어디가?, when_언제가?, Boring_심심해?, About_궁금해?의 핵심
 푸터에 tudac 로고 아이콘 삽입<br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/where_btn.png" alt="drawing" height="150px"/></p><p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/when_btn.png" alt="drawing" height="60"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/boring_btn.png" alt="drawing" height="60"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/about_btn.png" alt="drawing" height="60"/></p>
 
+###### 2020.06.25
+> (_kjmin622_)<br>
+Boring_심심해? 사용자 편의 및 버그 픽스<br>
+docs폴더에 문서 웹으로 제작<br>
