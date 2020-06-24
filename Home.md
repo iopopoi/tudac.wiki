@@ -120,7 +120,7 @@ Test.html에 여행/놀러 갈 날짜 정해주는 코드 작성, Test.html에 �
 ###### 2020.06.22~2020.06.23
 > (_iopopoi_)<br>
 어디가?와 언제가? 페이지의 디자인 및 반응형 기능 구현, 백엔드에서 구현한 기능 추가 및 디자인 설정<br>
-<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_where1.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_where2.png" alt="drawing" height="100"/></p>
+<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_where1.png" alt="drawing" height="160"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_where2.png" alt="drawing" height="150" /></p>
 
 > (_iopopoi_, _Lee-SungMin_)<br>
 tudac의 전체 페이지 디자인 회의 및 각 기능에 맞는 문구 작성, tudac에 추가작으로 필요한 기능 구상 및 계획 정리<br>
@@ -138,7 +138,7 @@ boring_심심해? 페이지의 디자인 및 반응형 구현, tudac의 main 페
 contact.html 디자인 수정<br>
 extra.css boring 반응형 추가,수정<br>
 indexPage 버튼 수정, 전체비율 조정, where 기본이미지 변경<br>
-<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_boring1.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_boring2.png" alt="drawing" height="100"/></p>
+<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_boring1.png" alt="drawing" height="150"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_boring2.png" alt="drawing" height="150"/></p>
 
 > (_kjmin622_)<br>
 boring_심심해? 이름 입력 -> 버튼 -> 백엔드 -> 데이터베이스 -> 백엔드에서 랜덤연산 -> 이름 및 할 일 POST 반환<br>
@@ -146,7 +146,7 @@ boring_심심해? 이름 입력 -> 버튼 -> 백엔드 -> 데이터베이스 -> 
 when_언제가? 텍스트로 구성된 결과창에서 캘린더로 결과창이 띄워지도록 변경<br>
 where_어디가?에 데이터베이스의 이미지도 같이 웹에 출력되도록 변경, 마커 이미지 변경<br>
 사이트 로고 생성<br>
-<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_cal1.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_cal2.png" alt="drawing" height="100"/></p>
+<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_cal1.png" alt="drawing" height="150"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/design_cal2.png" alt="drawing" height="150"/></p>
 
 > (_huskycat1202_)<br>
 map_db에 theme column 추가<br>
@@ -154,10 +154,11 @@ boring_db 생성, 데이터 추가<br>
 어디가 map에 연동될 theme icon 추가<br>
 map_db에 부산 5곳, 대구 5곳, 인천 5곳, 광주 5곳 추가<br>
 서문야시장 theme market.png -> shopping.png 변경, 오류 해결<br>
-<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/DB_1.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/DB_2.png" alt="drawing" height="100"/></p>
+<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/DB_1.png" alt="drawing" height="150"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/DB_2.png" alt="drawing" height="150"/></p>
 
 > (_Lee-SungMin_)<br>
 where_어디가?, when_언제가?, Boring_심심해?, About_궁금해?의 핵심 버튼 디자인 및 적용<br>
 캘린더 색감 수정 (버튼 색과 조화)<br>
 푸터에 tudac 로고 아이콘 삽입<br>
-<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/where_btn.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/when_btn.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/boring_btn.png" alt="drawing" height="100"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/about_btn.png" alt="drawing" height="100"/></p>
+<p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/where_btn.png" alt="drawing" height="150px"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/when_btn.png" alt="drawing" height="60"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/boring_btn.png" alt="drawing" height="60"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/about_btn.png" alt="drawing" height="60"/></p>
+
