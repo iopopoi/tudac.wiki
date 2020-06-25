@@ -163,8 +163,17 @@ where_어디가?, when_언제가?, Boring_심심해?, About_궁금해?의 핵심
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/where_btn.png" alt="drawing" height="150px"/></p><p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/when_btn.png" alt="drawing" height="60"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/boring_btn.png" alt="drawing" height="60"/><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/about_btn.png" alt="drawing" height="60"/></p>
 
 ###### 2020.06.25
+> (_team_)<br>
+Readme.md 수정<br>
+Release v1.0.1<br>
+Issue 처리<br>
+
 > (_kjmin622_)<br>
 Boring_심심해? 사용자 편의 및 버그 픽스<br>
 docs폴더에 문서 웹으로 제작<br>
 투닥 페이지 서버에 올림 [(바로가기)](https://kjmin622.pythonanywhere.com)<br>
 투닥 페이지 깃허브 웹호스팅 주소([iopopoi.github.io/tudac](https://iopopoi.github.io/tudac))로 접속 가능하도록 함<br>
+
+> (_huskycat1202_)<br>
+실행 영상 제작, 유투브 업로드<br>
+Readme.md에 영상 추가<br>
