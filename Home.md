@@ -4,7 +4,7 @@
 > 길정민_2019095414_[_(kjmin622)_](https://kjmin622.github.io)<br>
 > 김혜원_2019028313_[_(iopopoi)_](https://iopopoi.github.io)<br>
 > 이성민_2019000773_[_(Lee-SungMin)_](https://lee-sungmin.github.io)<br>
-> 이현지_2019052251_[_(huskycat202)_](https://huskycat1202.github.io)<br>
+> 이현지_2019052251_[_(huskycat1202)_](https://huskycat1202.github.io)<br>
 <br>
 
 ###  진행상황
