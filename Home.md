@@ -102,9 +102,8 @@ front 페이지들의 메인 color구성 및 수정<br>
 events.html 경로 수정<br>
 '어디가'에 들어갈 장소 DB(서울) 10곳 추가<br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/DB 1-10.png"
-alt="drawing" height="300"/></p>
-
-> (_kjmin622_)<br>
+alt="drawing" height="300"/></p><br>
+(_kjmin622_)<br>
 models.py에 지도 데이터베이스 클래스 생성 및 마이그레이션<br>
 '어디가'페이지 디자인이 끝나면 바로 이식 가능하도록 네이버 지도 api와 DB 연동한 테스트 웹 작성<br>
 <p align="center"><img src="https://github.com/iopopoi/tudac/blob/master/Progress/image/random_map_select.gif" alt="drawing" height="300"></img></p>
