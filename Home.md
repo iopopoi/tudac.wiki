@@ -174,5 +174,5 @@ docs폴더에 문서 웹으로 제작<br>
 (_huskycat1202_)<br>
 실행 영상 제작, 유투브 업로드<br>
 Readme.md에 영상 추가<br><br>
-(_iopopoi_, _Lee-SungMin)<br>
+(_iopopoi_, _Lee-SungMin_)<br>
 Readme.md 내용보충 및 수정
