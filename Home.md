@@ -166,7 +166,7 @@ where_어디가?, when_언제가?, Boring_심심해?, About_궁금해?의 핵심
 > (_team_)<br>
 Readme.md 수정<br>
 Release v1.0.1<br>
-Issue 처리<br>
+Issue bug+help wanted 해결<br>
 
 > (_kjmin622_)<br>
 Boring_심심해? 사용자 편의 및 버그 픽스<br>
@@ -177,3 +177,6 @@ docs폴더에 문서 웹으로 제작<br>
 > (_huskycat1202_)<br>
 실행 영상 제작, 유투브 업로드<br>
 Readme.md에 영상 추가<br>
+
+>(_iopopoi_, _Lee-SungMin)<br>
+Readme.md 내용보충 및 수정
