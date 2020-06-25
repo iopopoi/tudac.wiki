@@ -166,3 +166,5 @@ where_어디가?, when_언제가?, Boring_심심해?, About_궁금해?의 핵심
 > (_kjmin622_)<br>
 Boring_심심해? 사용자 편의 및 버그 픽스<br>
 docs폴더에 문서 웹으로 제작<br>
+투닥 페이지 서버에 올림 [(바로가기)](https://kjmin622.pythonanywhere.com)<br>
+투닥 페이지 깃허브 웹호스팅 주소([iopopoi.github.io/tudac](https://iopopoi.github.io/tudac))로 접속 가능하도록 함<br>
