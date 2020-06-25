@@ -77,9 +77,8 @@ footer기능 요소 수정<br><br>
 
 > (_kjmin622_) <br>
 index.html 포함 총 5개 html을 views.py - url.py에 추가(path 추가)<br>
-index페이지 경로 단순화 (localhost:xxxx로 바로 접근 가능하도록)
-
-> (_huskycat1202_) <br>
+index페이지 경로 단순화 (localhost:xxxx로 바로 접근 가능하도록)<br><br>
+(_huskycat1202_) <br>
 어디가, 언제가, 심심해 이미지 추가<br>
 개발자 멘트 이미지 추가
 
